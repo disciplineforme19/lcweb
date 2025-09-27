@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <title>LCweb – Svět bez aut není nic</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #0d0d0d;
+      color: white;
+      text-align: center;
+      padding-top: 100px;
+    }
+    h1 {
+      font-size: 3em;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 1.2em;
+      color: #999;
+    }
+    .cta {
+      margin-top: 40px;
+      display: inline-block;
+      background: crimson;
+      color: white;
+      padding: 15px 30px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      transition: background 0.3s ease;
+    }
+    .cta:hover {
+      background: #ff0033;
+    }
+  </style>
+</head>
+<body>
+  <h1>Nepředstírej to, ukaž se</h1>
+  <p>LCweb – místo, kde styl vítězí nad průměrem</p>
+  <a href="#" class="cta">Začni jízdu</a>
+</body>
+</html>
